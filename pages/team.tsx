@@ -112,9 +112,12 @@ const Actives = () => (
                       </h6>
                       
                       <div className="overflow-auto flex-grow-1 pb-3">
-                        <p className="text-dark text-center mb-0 bio-text">
-                          {item[1].bio || "Membro atuante do PET Elétrica UFBA."}
-                        </p>
+                        <p
+                          className="text-dark text-center mb-0 bio-text"
+                          dangerouslySetInnerHTML={{
+                            __html: item[1].bio || "Membro atuante do PET Elétrica UFBA."
+                          }}
+                        />  
                       </div>
                     </div>
 
