@@ -3,7 +3,7 @@
         "name": "Alanna Silva",
         "active": true,
         "image": "/images/team/alannasilva.jpg",
-        "bio": null,
+        "bio": "\"A verdade é que... Eu sou <del>o Homem</del> a Mulher de Ferro.\"",
         "signature": null,
         "dates": {
             "UFBA": "2024.1",       
@@ -39,7 +39,7 @@
         "name": "André Vitor Hamburgo",
         "active": true,
         "image": "/images/team/andrevitor.jpg",
-        "bio": null,
+        "bio": "\"Meu nome é André, mas me chamam de Deco! Gosto bastante das áreas de controle e potência e tenho uma grande admiração por elétrica de uma forma em geral, sou fascinado por tudo que esse curso tem me apresentado. Além do mais sou uma pessoa divertida e grande fã do Homem-aranha!!\"",
         "signature": null,
         "dates": {
             "UFBA": "2025.1",       
@@ -57,7 +57,7 @@
         "name": "Artur Farias",
         "active": true,
         "image": "/images/team/arturfarias.jpg",
-        "bio": null,
+        "bio": "\"Adoro viajar, eletrônica e sou fã nº1 do Bob Esponja.\"",
         "signature": null,
         "dates": {
             "UFBA": "2024.1",       
@@ -93,7 +93,7 @@
         "name": "Carla Cristina Neves",
         "active": true,
         "image": "/images/team/carlacristina.jpg",
-        "bio": null,
+        "bio": "\"Minhas paixões são patinar, ouvir músicas, animais e crepúsculo! Pretendo seguir a área de Sistemas Elétricos de Potência.\"",
         "signature": null,
         "dates": {
             "UFBA": "2024.1",       
@@ -129,7 +129,7 @@
         "name": "Francisco Redes",
         "active": true,
         "image": "/images/team/franciscoredes.jpg",
-        "bio": null,
+        "bio": "\"Faço Engenharia Elétrica para entender que se não funcionou, talvez o problema esteja entre a mesa e o banco.\"",
         "signature": null,
         "dates": {
             "UFBA": "2024.2",       
@@ -147,7 +147,7 @@
         "name": "Gabriel Silva",
         "active": true,
         "image": "/images/team/gabrielsilva.jpg",
-        "bio": null,
+        "bio": "\"Tenho interesse em eletrônica e controle. Amante de jogos souls, e de história.\"",
         "signature": null,
         "dates": {
             "UFBA": "2024.1",       
@@ -165,7 +165,7 @@
         "name": "Gustavo Almeida",
         "active": true,
         "image": "/images/team/gustavoalmeida.jpg",
-        "bio": null,
+        "bio": "\"Movido pelo compromisso de aproximar a ciência da comunidade. Busco integrar a inovação e o saber acadêmico para criar pontes, gerar desenvolvimento e impactar positivamente a sociedade.\"",
         "signature": null,
         "dates": {
             "UFBA": "2025.1",       
@@ -193,7 +193,7 @@
         "social": [
             {
                 "name": "email",
-                "link": "mailto:sem.com"
+                "link": "mailto:estudosilanaas@gmail.com"
             }
         ]
     },
@@ -201,7 +201,7 @@
         "name": "João Lucas Rocha Trindade",
         "active": true,
         "image": "/images/team/joaolucastrindade.jpg",
-        "bio": null,
+        "bio": "\"Entusiasta de controle e eletrônica. Aficionado por pinguins e pelo Pernalonga.\"",
         "signature": null,
         "dates": {
             "UFBA": "2024.1",       
@@ -219,7 +219,7 @@
         "name": "João Vitor Cruz",
         "active": true,
         "image": "/images/team/joaovitorcruz.jpg",
-        "bio": null,
+        "bio": "\"Interessado em tecnologias e em desafios da engenharia elétrica, falo inglês e um pouco de francês e gosto de ler sobre filosofia.\"",
         "signature": null,
         "dates": {
             "UFBA": "2025.2",       
@@ -237,7 +237,7 @@
         "name": "Julia Moraes",
         "active": true,
         "image": "/images/team/juliamoraes.jpg",
-        "bio": null,
+        "bio": "<i>“Depois do medo vem o mundo.”</i><br>— Clarice Lispector",
         "signature": null,
         "dates": {
             "UFBA": "2026.1",       
@@ -273,7 +273,7 @@
         "name": "Natália Santos",
         "active": true,
         "image": "/images/team/nataliasantos.jpg",
-        "bio": null,
+        "bio": "Técnica em Eletromecânica pelo IFBA – Campus Irecê, me interesso pela área de eletrônica. Natural de Morro do Chapéu, Bahia.<br>Gosto de viajar, conhecer novos lugares e pessoas.",
         "signature": null,
         "dates": {
             "UFBA": "2024.1",       
@@ -291,7 +291,7 @@
         "name": "Paulo Santana",
         "active": true,
         "image": "/images/team/paulosantana.jpg",
-        "bio": null,
+        "bio": "<i>“Cogito, ergo sum.”</i><br>Estudante de Engenharia Elétrica e guitarrista nas horas vagas. Interesse em ver como o mundo funciona nos pequenos detalhes!",
         "signature": null,
         "dates": {
             "UFBA": "2021.2",       
@@ -309,7 +309,7 @@
         "name": "Pedro Gustavo Maira",
         "active": true,
         "image": "/images/team/pedrogustavo.jpg",
-        "bio": null,
+        "bio": "\"Nem tudo é o que parece ser e nada parece ser o que é\"",
         "signature": null,
         "dates": {
             "UFBA": "2026.1",       
@@ -327,7 +327,7 @@
         "name": "Maicon Deivid Pereira",
         "active": true,
         "image": "/images/team/maiconDeivid.jpg",
-        "bio": null,
+        "bio": "Professor tutor do PET Elétrica UFBA.",
         "signature": null,
         "dates": {
             "UFBA": 2018,
